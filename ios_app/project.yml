@@ -1,0 +1,35 @@
+name: FoodVolumeScanner
+options:
+  bundleIdPrefix: com.foodvolume
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16"
+
+settings:
+  SWIFT_VERSION: "5.9"
+
+targets:
+  FoodVolumeScanner:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: FoodVolumeScanner
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.foodvolume.scanner
+      DEVELOPMENT_TEAM: ""
+      INFOPLIST_FILE: FoodVolumeScanner/Info.plist
+      TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: FoodVolumeScanner/Info.plist
+      properties:
+        UILaunchStoryboardName: LaunchScreen
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSCameraUsageDescription: "This app uses the camera to scan food and estimate its volume."
+        UIRequiredDeviceCapabilities:
+          - armv7
+          - arkit
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations: {}

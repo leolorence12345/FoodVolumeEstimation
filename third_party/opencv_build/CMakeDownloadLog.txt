@@ -1,0 +1,132 @@
+#use_cache "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache"
+#do_unpack "v0.1.2e.zip" "962ce79e0b95591f226431f7b5f152cd" "https://github.com/opencv/ade/archive/v0.1.2e.zip" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/3rdparty/ade"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/ade/962ce79e0b95591f226431f7b5f152cd-v0.1.2e.zip"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/ade/962ce79e0b95591f226431f7b5f152cd-v0.1.2e.zip" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/ade/962ce79e0b95591f226431f7b5f152cd-v0.1.2e.zip"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/ade/962ce79e0b95591f226431f7b5f152cd-v0.1.2e.zip" "https://github.com/opencv/ade/archive/v0.1.2e.zip"
+#try 1
+# Could not resolve host: github.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_bgm.i" "0ea90e7a8f3f7876d450e4149c97c74f" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_bgm.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_bgm.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ea90e7a8f3f7876d450e4149c97c74f-boostdesc_bgm.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ea90e7a8f3f7876d450e4149c97c74f-boostdesc_bgm.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ea90e7a8f3f7876d450e4149c97c74f-boostdesc_bgm.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ea90e7a8f3f7876d450e4149c97c74f-boostdesc_bgm.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_bgm.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_bgm_bi.i" "232c966b13651bd0e46a1497b0852191" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_bgm_bi.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_bgm_bi.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/232c966b13651bd0e46a1497b0852191-boostdesc_bgm_bi.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/232c966b13651bd0e46a1497b0852191-boostdesc_bgm_bi.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/232c966b13651bd0e46a1497b0852191-boostdesc_bgm_bi.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/232c966b13651bd0e46a1497b0852191-boostdesc_bgm_bi.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_bgm_bi.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_bgm_hd.i" "324426a24fa56ad9c5b8e3e0b3e5303e" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_bgm_hd.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_bgm_hd.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/324426a24fa56ad9c5b8e3e0b3e5303e-boostdesc_bgm_hd.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/324426a24fa56ad9c5b8e3e0b3e5303e-boostdesc_bgm_hd.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/324426a24fa56ad9c5b8e3e0b3e5303e-boostdesc_bgm_hd.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/324426a24fa56ad9c5b8e3e0b3e5303e-boostdesc_bgm_hd.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_bgm_hd.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_binboost_064.i" "202e1b3e9fec871b04da31f7f016679f" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_binboost_064.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_binboost_064.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/202e1b3e9fec871b04da31f7f016679f-boostdesc_binboost_064.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/202e1b3e9fec871b04da31f7f016679f-boostdesc_binboost_064.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/202e1b3e9fec871b04da31f7f016679f-boostdesc_binboost_064.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/202e1b3e9fec871b04da31f7f016679f-boostdesc_binboost_064.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_binboost_064.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_binboost_128.i" "98ea99d399965c03d555cef3ea502a0b" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_binboost_128.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_binboost_128.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/98ea99d399965c03d555cef3ea502a0b-boostdesc_binboost_128.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/98ea99d399965c03d555cef3ea502a0b-boostdesc_binboost_128.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/98ea99d399965c03d555cef3ea502a0b-boostdesc_binboost_128.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/98ea99d399965c03d555cef3ea502a0b-boostdesc_binboost_128.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_binboost_128.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_binboost_256.i" "e6dcfa9f647779eb1ce446a8d759b6ea" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_binboost_256.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_binboost_256.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/e6dcfa9f647779eb1ce446a8d759b6ea-boostdesc_binboost_256.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/e6dcfa9f647779eb1ce446a8d759b6ea-boostdesc_binboost_256.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/e6dcfa9f647779eb1ce446a8d759b6ea-boostdesc_binboost_256.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/e6dcfa9f647779eb1ce446a8d759b6ea-boostdesc_binboost_256.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_binboost_256.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "boostdesc_lbgm.i" "0ae0675534aa318d9668f2a179c2a052" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_lbgm.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/boostdesc_lbgm.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ae0675534aa318d9668f2a179c2a052-boostdesc_lbgm.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ae0675534aa318d9668f2a179c2a052-boostdesc_lbgm.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ae0675534aa318d9668f2a179c2a052-boostdesc_lbgm.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/boostdesc/0ae0675534aa318d9668f2a179c2a052-boostdesc_lbgm.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/34e4206aef44d50e6bbcd0ab06354b52e7466d26/boostdesc_lbgm.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "vgg_generated_48.i" "e8d0dcd54d1bcfdc29203d011a797179" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_48.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/vgg_generated_48.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/e8d0dcd54d1bcfdc29203d011a797179-vgg_generated_48.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/e8d0dcd54d1bcfdc29203d011a797179-vgg_generated_48.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/e8d0dcd54d1bcfdc29203d011a797179-vgg_generated_48.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/e8d0dcd54d1bcfdc29203d011a797179-vgg_generated_48.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_48.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "vgg_generated_64.i" "7126a5d9a8884ebca5aea5d63d677225" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_64.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/vgg_generated_64.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7126a5d9a8884ebca5aea5d63d677225-vgg_generated_64.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7126a5d9a8884ebca5aea5d63d677225-vgg_generated_64.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7126a5d9a8884ebca5aea5d63d677225-vgg_generated_64.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7126a5d9a8884ebca5aea5d63d677225-vgg_generated_64.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_64.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "vgg_generated_80.i" "7cd47228edec52b6d82f46511af325c5" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_80.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/vgg_generated_80.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7cd47228edec52b6d82f46511af325c5-vgg_generated_80.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7cd47228edec52b6d82f46511af325c5-vgg_generated_80.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7cd47228edec52b6d82f46511af325c5-vgg_generated_80.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/7cd47228edec52b6d82f46511af325c5-vgg_generated_80.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_80.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
+#do_copy "vgg_generated_120.i" "151805e03568c9f490a5e3a872777b75" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_120.i" "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d"
+#missing "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv_build/downloads/xfeatures2d/vgg_generated_120.i"
+#check_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/151805e03568c9f490a5e3a872777b75-vgg_generated_120.i"
+#mismatch_md5 "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/151805e03568c9f490a5e3a872777b75-vgg_generated_120.i" "d41d8cd98f00b204e9800998ecf8427e"
+#delete "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/151805e03568c9f490a5e3a872777b75-vgg_generated_120.i"
+#cmake_download "/Users/leo/FoodProject/FoodVolumeEstimation/third_party/opencv/.cache/xfeatures2d/vgg/151805e03568c9f490a5e3a872777b75-vgg_generated_120.i" "https://raw.githubusercontent.com/opencv/opencv_3rdparty/fccf7cd6a4b12079f73bbfb21745f9babcd4eb1d/vgg_generated_120.i"
+#try 1
+# Could not resolve host: raw.githubusercontent.com
+# Closing connection
+# 
+
